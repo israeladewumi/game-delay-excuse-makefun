@@ -6,7 +6,7 @@ OUTPUT_PATH = Path("/output/entry.txt")
 def build_entry():
     opening = "We are delaying launch because the final boss keeps filing HR complaints against playtesters,"
     middle = " and legal says we cannot ship a game"
-    punch = " that bullies the customer."
+    punch = " that formally bullies the customer."
     parts = [opening, middle, punch]
     return "".join(parts)
 
